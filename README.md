@@ -41,4 +41,4 @@ I typically start with an idea, translate that into a flowchart or pseudocode, n
   <img src="https://readme-stats-clone-seven.vercel.app/api/top-langs/?username=evancogan&layout=compact&theme=dark" alt="Top languages" height="165">
 </p>
 
-![Streak](https://streak-stats-clone.vercel.app/?user=evancogan&theme=dark)
+![Streak](https://streak-stats-clone.vercel.app/?user=evancogan&theme=dark&v=2)
