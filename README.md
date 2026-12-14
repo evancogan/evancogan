@@ -34,7 +34,11 @@ I typically start with an idea, translate that into a flowchart or pseudocode, n
 
 ## Stats
 
+### LeetCode
+
 [![LeetCode stats](https://leetcard.jacoblin.cool/evancogan?theme=dark)](https://leetcode.com/u/evancogan/) [![LeetCode current streak](https://leetinfo-api.vercel.app/api/badge?username=evancogan&stat=streak)](https://leetcode.com/u/evancogan/)
+
+### GitHub
 
 <p>
   <img src="https://readme-stats-clone-seven.vercel.app/api?username=evancogan&show_icons=true&theme=dark" alt="GitHub stats" height="165">
