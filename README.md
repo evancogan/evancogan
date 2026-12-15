@@ -41,11 +41,11 @@ I typically start with an idea, translate that into a flowchart or pseudocode, n
 ### GitHub
 
 <p>
-  <img src="https://readme-stats-clone-seven.vercel.app/api?username=evancogan&show_icons=true&theme=dark" alt="GitHub stats" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=evancogan&show_icons=true&theme=dark" alt="GitHub stats" height="165">
 </p>
 
 ![Streak](https://streak-stats.demolab.com/?user=evancogan&theme=dark)
 
 <p>
-  <img src="https://readme-stats-clone-seven.vercel.app/api/top-langs/?username=evancogan&layout=compact&theme=dark" alt="Top languages" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=evancogan&layout=compact&theme=dark" alt="Top languages" height="165">
 </p>
