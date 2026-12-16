@@ -8,7 +8,7 @@ CS is my passion, and I'm excited to learn!
 I highly encourage you to email me at
 
 ```
-evan.cogan@gmail.com
+contact@evanjamesprogramming.dev
 ```
 
 if you're interested in working with me, it would be my pleasure to work and grow alongside you.
