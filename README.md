@@ -36,7 +36,9 @@ I typically start with an idea, translate that into a flowchart or pseudocode, n
 
 ### LeetCode
 
-[![LeetCode stats](https://leetcard.jacoblin.cool/evancogan?theme=dark)](https://leetcode.com/u/evancogan/) [![LeetCode current streak](https://leetinfo-api.vercel.app/api/badge?username=evancogan&stat=streak)](https://leetcode.com/u/evancogan/)
+[![LeetCode stats](https://leetcard.jacoblin.cool/evancogan?theme=dark)](https://leetcode.com/u/evancogan/)
+
+[![LeetCode current streak](https://leetinfo-api.vercel.app/api/badge?username=evancogan&stat=streak)](https://leetcode.com/u/evancogan/)
 
 ### GitHub
 
