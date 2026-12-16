@@ -23,6 +23,8 @@ if you're interested in working with me, it would be my pleasure to work and gro
 
 ![Particularly enjoy](https://skillicons.dev/icons?i=mysql,cpp,kotlin) ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 
+<p><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=evancogan&layout=compact&theme=dark" alt="Top languages" height="165"></p>
+
 ## How I work
 
 I typically start with an idea, translate that into a flowchart or pseudocode, nail down dependencies, and then iterate. I use AI agents on some projects, and I say so in those READMEs. I prefer to use AI under strict scrutiny, leveraging robust CI/CD and TDD to ensure the code it writes is on spec. I write down what I learn in each project's README, including what didn't work.
@@ -47,7 +49,3 @@ I typically start with an idea, translate that into a flowchart or pseudocode, n
 </p>
 
 ![Streak](https://streak-stats.demolab.com/?user=evancogan&theme=dark)
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=evancogan&layout=compact&theme=dark" alt="Top languages" height="165">
-</p>
